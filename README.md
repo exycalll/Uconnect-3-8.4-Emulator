@@ -1,6 +1,8 @@
 # you need python 3.12 specifically ! download it from here (https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe) for windows x64. any other systems go to here (https://www.python.org/downloads/release/python-31210/)
 make sure to do it globally !
 
+# beamng.drive update ! this emulator has been sitting dormant for ages, so i thought id get back at it, so i completely implemented performance pages and SXM Travel Link ! be sure to download this .zip and add to beam mod folder (C:\Users\YOUR USERNAME!\AppData\Local\BeamNG\BeamNG.drive\current\mods). i hope yall enjoy and join the discord to get connected and get all the updates, cya in the next upd !
+
 # Uconnect 8.4AN emulator
 
 the **stock** Uconnect 8.4AN touchscreen software (RA4 17.43.01, MY15 NAFTA — Dodge/Chrysler/Jeep/Ram 2015-2017)
